@@ -2,7 +2,7 @@
 
 // Replace this with your sister's WhatsApp number.
 // Example: 919876543210
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const WHATSAPP_NUMBER = "8000973818";
 
 
 // MOBILE NAVBAR
